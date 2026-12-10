@@ -3,7 +3,7 @@
 **To:** Chief Financial Officer, Saher Distributors Limited
 **Subject:** Replacement of IAS 1 by IFRS 18 *Presentation and Disclosure in Financial Statements*, with the related IAS 7 amendments
 **Basis:** FY 2026 (year ended 30 June 2026) statement of profit or loss, used as the restatement baseline; Rs million unless stated
-**Status:** Draft 2, after independent review
+**Status:** Draft 3, after independent review and CFO decisions on the FX loss and the tax rate
 
 ---
 
@@ -12,9 +12,9 @@
 IFRS 18 supersedes IAS 1 (IFRS 18, para. C8). It changes presentation, not measurement: profit before taxation (Rs 1,510m) and profit for the year (Rs 1,060m) do not change, but the structure that feeds the covenant and investor briefings does. Five findings matter most:
 
 1. **Timing.** IFRS 18 applies to annual periods beginning on or after 1 January 2027 (IFRS 18, para. C1), and the SECP has notified the same date (SECP, 2025b). Saher's first IFRS 18 annual financial statements will be for **FY 2028 (1 July 2027 to 30 June 2028)**, with FY 2027 as the restated comparative. FY 2027 began on **1 July 2026**, so its data must already be captured under the new categories.
-2. **Operating profit falls by Rs 180m**, from Rs 1,845m to **Rs 1,665m**, because profit on bank deposits and T-bills (Rs 140m) and dividends (Rs 40m) move to investing (IFRS 18, para. 53). The new **profit before financing and income taxes is Rs 1,920m** (IFRS 18, para. 69(b)).
-3. **Covenant headroom narrows.** EBITDA rebuilt on IFRS 18 operating profit falls from Rs 2,145m to **Rs 1,965m**; cover drops from **5.23x to 4.79x** against the 4.0x minimum, and headroom from Rs 505m to Rs 325m. There is no breach on the brief's simplified definition, but the cushion shrinks by about a third.
-4. **Investor measures move into the notes.** Adjusted profit after tax is a management-defined performance measure (MPM) requiring a reconciliation and tax effects in a single note (IFRS 18, paras. 117, 121–123). EBITDA falls outside MPM rules only if defined as the subtotal in para. 118(b).
+2. **Operating profit falls by Rs 155m**, from Rs 1,845m to **Rs 1,690m**. Profit on bank deposits and T-bills (Rs 140m) and dividends (Rs 40m) move to investing (IFRS 18, para. 53), while the Rs 25m exchange loss on the supplier payable moves to financing under the policy adopted (IFRS 18, para. B67). The new **profit before financing and income taxes is Rs 1,945m** (IFRS 18, para. 69(b)).
+3. **Covenant headroom narrows.** EBITDA rebuilt on IFRS 18 operating profit falls from Rs 2,145m to **Rs 1,990m**; cover drops from **5.23x to 4.85x** against the 4.0x minimum, and headroom from Rs 505m to Rs 350m. There is no breach on the brief's simplified definition, but the cushion shrinks by about 30%.
+4. **Investor measures move into the notes.** Adjusted profit after tax (**Rs 1,031.5m** at the assumed 5% tax rate on the vehicle gain) is a management-defined performance measure (MPM) requiring a reconciliation and tax effects in a single note (IFRS 18, paras. 117, 121–123). EBITDA falls outside MPM rules only if defined as the subtotal in para. 118(b).
 5. **Operating cash flow classification shifts by Rs 220m.** Interest paid moves to financing, and interest and dividends received move to investing (IAS 7, para. 34A).
 
 **Priority actions:** confirm the covenant definition with lenders, reconfigure the chart of accounts for FY 2027 data, and set Audit Committee governance over MPMs (Section 6).
@@ -64,7 +64,7 @@ Income and expenses are classified as **operating, investing, financing, income 
 - **Investing:** income and expenses from equity-accounted associates and joint ventures, cash and cash equivalents, and assets generating a return individually and largely independently of other resources (IFRS 18, para. 53).
 - **Financing:** income and expenses from liabilities that only raise finance, such as bank borrowings (IFRS 18, paras. 59–60). For other liabilities, only interest and interest-rate effects identified under other standards are financing (IFRS 18, para. 61), including lease interest (IFRS 18, para. B54(c)).
 - **Operating:** the residual, including volatile and unusual items (IFRS 18, paras. 52, B42).
-- **Foreign exchange differences** follow the category of the item that gave rise to them (IFRS 18, para. B65), with operating as the undue-cost-or-effort fallback (IFRS 18, para. B68).
+- **Foreign exchange differences** follow the category of the item that gave rise to them (IFRS 18, paras. B65–B66). For a liability arising on extended credit terms, judgement decides whether the difference relates to the financing or the operating element, and it is not split between categories (IFRS 18, para. B67). Operating is the undue-cost-or-effort fallback (IFRS 18, para. B68).
 
 ### 4.2 New mandatory subtotals
 
@@ -105,19 +105,20 @@ Items are grouped by shared characteristics, disaggregated where material and fa
 | Distribution costs | (1,350) | (1,350) | Operating |
 | Administrative expenses | (620) | (620) | Operating |
 | Other income / Other operating income | 310 | 130 | Operating (scrap 100, vehicle gain 30) |
-| Other expenses / Other operating expenses | (95) | (95) | Operating (WPPF/WWF 70, FX loss 25) |
-| **Operating profit** | **1,845** | **1,665** | Subtotal (para. 69(a)) |
+| Other expenses / Other operating expenses | (95) | (70) | Operating (WPPF/WWF 70) |
+| **Operating profit** | **1,845** | **1,690** | Subtotal (para. 69(a)) |
 | Share of profit of associate | 75 | 75 | Investing |
 | Profit on bank deposits and T-bills | — | 140 | Investing |
 | Dividend income from listed shares | — | 40 | Investing |
-| **Profit before financing and income taxes** | — | **1,920** | Subtotal (para. 69(b)) |
+| **Profit before financing and income taxes** | — | **1,945** | Subtotal (para. 69(b)) |
 | Interest on running finance and term loan | (410) combined | (350) | Financing |
 | Interest on lease liabilities | | (60) | Financing |
+| Exchange loss on foreign supplier payable | (in other expenses) | (25) | Financing |
 | **Profit before taxation** | **1,510** | **1,510** | Unchanged |
 | Taxation | (450) | (450) | Income taxes |
 | **Profit for the year** | **1,060** | **1,060** | Unchanged |
 
-**Reconciliation:** 1,665 + 75 + 140 + 40 = 1,920; 1,920 − 350 − 60 = 1,510; 1,510 − 450 = 1,060. Operating profit moves by −140 − 40 = **−180**.
+**Reconciliation:** 1,690 + 75 + 140 + 40 = 1,945; 1,945 − 350 − 60 − 25 = 1,510; 1,510 − 450 = 1,060. Operating profit moves by −140 − 40 + 25 = **−155**.
 
 ### 5.2 Line-by-line rationale
 
@@ -127,7 +128,7 @@ Items are grouped by shared characteristics, disaggregated where material and fa
 - **Vehicle disposal gain (Rs 30m): operating.** Gains on disposal of property, plant and equipment are classified in operating (IFRS 18, para. B60(a)).
 - **Scrap sales (Rs 100m): operating**, as incidental proceeds of distribution, under the residual rule (IFRS 18, para. 52).
 - **WPPF and WWF (Rs 70m): operating**, the policy adopted for this paper. The IASB is exploring whether some non-income taxes may sit in the income-tax category (IASB, 2026, para. 2), so Saher should monitor it.
-- **Supplier-payable FX loss (Rs 25m): operating.** FX follows its item (IFRS 18, para. B65), and consumption of purchased goods is operating (IFRS 18, para. B55(a)). *Assumption:* ordinary trade terms; extended credit would need judgement under para. B67.
+- **Supplier-payable FX loss (Rs 25m): financing**, the policy adopted for this paper. The payable is treated as extended foreign-currency credit, so judgement under para. B67 attributes the whole difference to the financing element, without allocation between categories (IFRS 18, paras. B65, B67). On ordinary trade terms it would be operating, because purchases of goods are operating (IFRS 18, paras. B55, B65). The credit terms supporting this judgement should be documented.
 - **Finance costs (Rs 410m): financing.** Borrowings only raise finance (IFRS 18, paras. 59(a), 60), and lease interest is financing (IFRS 18, para. B54(c)). They are shown separately where material (IFRS 18, para. 42).
 - **"Other income" is relabelled** to describe its contents faithfully (IFRS 18, paras. 43, B24–B26).
 
@@ -147,21 +148,21 @@ No split has been estimated; the FY 2027 ledger must capture it.
 
 | Rs million | Current basis (IAS 1) | IFRS 18 basis |
 |---|---:|---:|
-| Operating profit | 1,845 | 1,665 |
+| Operating profit | 1,845 | 1,690 |
 | Add: depreciation and amortisation | 300 | 300 |
-| **EBITDA** | **2,145** | **1,965** |
+| **EBITDA** | **2,145** | **1,990** |
 | Finance costs | 410 | 410 |
-| **Cover (EBITDA ÷ finance costs)** | **5.23x** | **4.79x** |
+| **Cover (EBITDA ÷ finance costs)** | **5.23x** | **4.85x** |
 | Minimum EBITDA at 4.0x | 1,640 | 1,640 |
-| **Headroom** | **505** | **325** |
-| Headroom as % of EBITDA | 23.5% | 16.5% |
-| Maximum finance costs before breach | 536 | 491 |
+| **Headroom** | **505** | **350** |
+| Headroom as % of EBITDA | 23.5% | 17.6% |
+| Maximum finance costs before breach | 536 | 498 |
 
-On the IFRS 18 basis EBITDA can fall about 16.5% before a breach (23.5% today), and finance costs can rise only Rs 81m (Rs 126m today). This is a **proxy using the brief's simplified definition**, not a covenant certificate. The facility agreement may define EBITDA, finance costs or accounting-change protection differently.
+On the IFRS 18 basis EBITDA can fall about 17.6% before a breach (23.5% today), and finance costs can rise only Rs 88m (Rs 126m today). The denominator is the Rs 410m interest charge. If the lender reads "finance costs" as every financing-category expense, including the Rs 25m FX loss, cover falls to **4.57x** (Rs 1,990m ÷ Rs 435m) and headroom to Rs 250m. This is a **proxy using the brief's simplified definition**, not a covenant certificate. The facility agreement may define EBITDA, finance costs or accounting-change protection differently.
 
 **MPM status of EBITDA:**
-- **Option A, IFRS 18 basis (Rs 1,965m):** IFRS 18 operating profit before depreciation and amortisation matches para. 118(b), so it is **not an MPM**. Any future IAS 36 impairment must also be added back to keep this status.
-- **Option B, legacy basis (Rs 2,145m):** this includes Rs 180m of investing income, so it is an MPM requiring paras. 121–123 disclosures, including the tax effect of that adjustment.
+- **Option A, IFRS 18 basis (Rs 1,990m):** IFRS 18 operating profit before depreciation and amortisation matches para. 118(b), so it is **not an MPM**. Any future IAS 36 impairment must also be added back to keep this status.
+- **Option B, legacy basis (Rs 2,145m):** this differs by Rs 155m (it adds Rs 180m of investing income and deducts the Rs 25m FX loss now in financing), so it is an MPM requiring paras. 121–123 disclosures, including the tax effect of those adjustments.
 
 Option A is preferred. It keeps the investor metric aligned with a reported IFRS subtotal, removes a quarterly reconciliation and tax-effect disclosure, and simplifies the lender conversation because both parties start from the same reported figure. Option B preserves continuity with past briefings but carries the full MPM disclosure burden every quarter.
 
@@ -173,10 +174,10 @@ Adjusted PAT is publicised and adjusts an IFRS total, so it is an MPM (IFRS 18, 
 |---|---:|
 | Profit for the year | 1,060 |
 | Less: gain on disposal of delivery vehicles | (30) |
-| Add: tax effect of the gain | *Pending: not supplied* |
-| **Adjusted PAT before the tax effect** | **1,030** |
+| Add: tax on the gain at 5% (30 × 5%) | 1.5 |
+| **Adjusted PAT** | **1,031.5** |
 
-The Rs 450m total tax charge does not identify the tax on the gain, and para. 123(d) requires it. No rate is assumed; the tax computation must supply it.
+The net adjustment is Rs 28.5m. The 5% rate is an assumption specified by the CFO for this paper, not a figure derived from the Rs 450m tax charge. The MPM note must state the tax effect and how it was determined (IFRS 18, para. 123(d)–(e)), so the rate should be confirmed against the FY 2026 tax computation before publication.
 
 ### 5.6 Cash flow classification
 
@@ -190,11 +191,11 @@ The actions are ordered by consequence. A covenant misunderstanding is the only 
 
 | Priority | Action | Owner | Timing |
 |---|---|---|---|
-| 1. Covenant | Have counsel check whether the facility defines EBITDA under prevailing standards or frozen GAAP. Agree a written definition with the lender: keep the legacy Rs 2,145m basis, or reset the ratio for the IFRS 18 base. Accepting IFRS 18 silently forfeits Rs 180m of headroom. | CFO, Treasury, Legal | Before the first covenant certificate on IFRS 18 figures |
+| 1. Covenant | Have counsel check whether the facility defines EBITDA under prevailing standards or frozen GAAP. Agree a written definition with the lender: keep the legacy Rs 2,145m basis, or reset the ratio for the IFRS 18 base. Accepting IFRS 18 silently forfeits Rs 155m of headroom. | CFO, Treasury, Legal | Before the first covenant certificate on IFRS 18 figures |
 | 2. Systems and data | Tag every income and expense account to an IFRS 18 category, split "other income" and finance costs, and capture depreciation and employee benefits by function. Run IAS 1 and IFRS 18 in parallel each FY 2027 quarter for the C3 and C5 reconciliations. | Financial Controller, IT | Immediately |
 | 3. Classification matrix | Document the main-business-activity assessment and the rationale for each judgemental line (associate, deposits, shares, vehicles, scrap, FX, leases). | Financial Reporting | Q3 FY 2027 |
 | 4. MPM governance | Adopt Option A for EBITDA. Keep Adjusted PAT with an approved definition and tax-effect method, and align investor presentations, PSX announcements and the directors' report (IAS 34, para. 16A(m)). | Audit Committee, Investor Relations, Tax | Before Q1 FY 2028 |
-| 5. Communication | Disclose the expected impact in FY 2027 financial statements (operating profit about −Rs 180m; operating cash flow +Rs 220m on reclassification), and brief analysts and lenders before the first IFRS 18 quarter. | CFO, Investor Relations | FY 2027 annual report |
+| 5. Communication | Disclose the expected impact in FY 2027 financial statements (operating profit about −Rs 155m; operating cash flow +Rs 220m on reclassification), and brief analysts and lenders before the first IFRS 18 quarter. | CFO, Investor Relations | FY 2027 annual report |
 | 6. Policy watch | Monitor the IASB non-income tax project for WWF (IASB, 2026, para. 2). Do not elect early adoption. | Financial Reporting | Ongoing |
 
 ---
@@ -217,5 +218,6 @@ The actions are ordered by consequence. A covenant misunderstanding is the only 
 2. **IASB-registered text of IFRS 18.** Paragraph numbers were verified against the EU Council reproduction of the IASB text, through a text-extraction tool, not against the IASB's registration-only copy.
 3. **IFRS 18 issue date.** "April 2024" is cited from ICAP (2025, p. 162). The exact day was not confirmed from a primary source.
 4. **IASB non-income tax project after June 2026.** Later decisions affecting WWF were not checked.
-5. **Company data not supplied, and deliberately not estimated:** the tax effect of the vehicle gain; the functional split of depreciation and employee benefits; impairment losses; borrowing terms; the executed facility agreement and covenant-test dates; working-capital data; and FY 2027 figures.
-6. **FX classification** rests on an unconfirmed assumption that the supplier payable is on ordinary trade terms.
+5. **Company data not supplied, and deliberately not estimated:** the functional split of depreciation and employee benefits; impairment losses; borrowing terms; the executed facility agreement and covenant-test dates; working-capital data; and FY 2027 figures.
+6. **CFO-specified assumptions.** The 5% tax rate on the vehicle gain, and the financing classification of the Rs 25m FX loss (treating the payable as extended credit under para. B67), were specified by the CFO. Neither the rate nor the credit terms are evidenced in the data supplied.
+7. **Covenant denominator.** Whether the facility's "finance costs" includes the FX loss could not be checked without the facility agreement.

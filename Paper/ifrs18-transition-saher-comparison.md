@@ -3,7 +3,7 @@
 **Subject:** Response to the independent (ChatGPT) review of the IFRS 18 transition paper for Saher Distributors Limited
 **Paper reviewed:** `Paper/ifrs18-transition-saher.md` (Draft 2 replaces Draft 1)
 **Date:** 11 December 2026
-**Related files:** `ifrs18-transition-saher.md` / `.docx` hold the paper itself (Draft 2, which combines Claude's self-grading fixes and the ChatGPT review fixes). Draft 1 is kept as `ifrs18-transition-saher-paper.md` / `.docx`. This file records the comparison with the ChatGPT review.
+**Related files:** `ifrs18-transition-saher.md` / `.docx` hold the paper itself (Draft 2, which combines Claude's self-grading fixes and the ChatGPT review fixes). Draft 1 is kept as `ifrs18-transition-saher-paper1.md` / `.docx`. This file records the comparison with the ChatGPT review.
 
 ---
 
@@ -90,8 +90,19 @@ These are Claude's own grades, not an independent review. A second ChatGPT pass 
 
 ---
 
-## 6. Open items
+## 6. Draft 3 changes (CFO decisions, 11 December 2026)
 
-1. **Tax on the Rs 30m vehicle gain.** Without it, the financial and covenant area cannot honestly go above 9.0.
-2. **Exchange-loss treatment.** Confirm whether the Rs 25m loss on the supplier payable belongs in operating (as assumed) or financing.
-3. **Grades tab in the Sheet.** It still shows the Draft 1 scores.
+| Decision | Effect in the paper |
+|---|---|
+| Rs 25m FX loss on the supplier payable goes to **financing** (payable treated as extended credit; IFRS 18, para. B67, checked against the EU Council text) | Operating profit 1,690 (was 1,665); profit before financing and income taxes 1,945 (was 1,920); financing expenses 435; PBT still 1,510 |
+| **5% tax rate** on the Rs 30m vehicle gain (CFO-specified assumption) | Tax effect Rs 1.5m; Adjusted PAT Rs 1,031.5m |
+| Knock-on: EBITDA | Rs 1,990m (was 1,965); cover 4.85x on Rs 410m finance costs (4.57x if the lender counts the FX loss); headroom Rs 350m |
+
+Word count after the changes: about 2,860 including tables and 2,260 excluding them, still within range. Both assumptions are logged in the paper's appendix as specified by the CFO and not evidenced in the supplied data.
+
+Revised self-grade: **Financial and covenant analysis 9.5** (Adjusted PAT now complete, covenant sensitivity added); the other areas stay at 9.5. These are still Claude's own grades.
+
+## 7. Open items
+
+1. **Independent review of Draft 3** (for example a second ChatGPT pass).
+2. **Grades tab in the Sheet.** It still shows the Draft 1 scores.
