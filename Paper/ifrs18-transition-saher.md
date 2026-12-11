@@ -3,7 +3,7 @@
 **To:** Chief Financial Officer, Saher Distributors Limited
 **Subject:** Replacement of IAS 1 by IFRS 18 *Presentation and Disclosure in Financial Statements*, with the related IAS 7 amendments
 **Basis:** FY 2026 (year ended 30 June 2026) statement of profit or loss, used as the restatement baseline; Rs million unless stated
-**Status:** Draft 3, after independent review and CFO decisions on the FX loss and the tax rate
+**Status:** Draft 4: Draft 3 with three citation and wording corrections from the independent review of the Transition Manual
 
 ---
 
@@ -33,7 +33,7 @@ ICAP's Accounting Standards Board described IFRS 18 as a priority standard (ICAP
 
 ### 2.3 SECP
 
-S.R.O. 2444(I)/2025, dated 12 December 2025, was issued under section 510 read with section 225(1) of the Companies Act, 2017. It partially modifies S.R.O. 633(I)/2014 by replacing IAS 1 with IFRS 18 (and IFRS 19), for annual reporting periods beginning on or after 1 January 2027 (SECP, 2025b). The SECP's document record lists it as created on 18 December 2025 (SECP, 2025a). The notification text contains no wording on early adoption. KPMG Pakistan reports the same terms (KPMG Pakistan, 2026, p. 12).
+S.R.O. 2444(I)/2025, dated 12 December 2025, was issued under section 510 read with section 225(1) of the Companies Act, 2017. It partially modifies S.R.O. 633(I)/2014 by replacing IAS 1 with IFRS 18 in the list of notified standards, and also notifies IFRS 19, for annual reporting periods beginning on or after 1 January 2027 (SECP, 2025b). The SECP's document record lists it as created on 18 December 2025 (SECP, 2025a). The notification text contains no wording on early adoption. KPMG Pakistan reports the same terms (KPMG Pakistan, 2026, p. 12).
 
 **Implication:** the IASB, ICAP and the SECP align on 1 January 2027. FY 2028 is Saher's mandatory year.
 
@@ -68,7 +68,7 @@ Income and expenses are classified as **operating, investing, financing, income 
 
 ### 4.2 New mandatory subtotals
 
-Three totals and subtotals are required: **operating profit or loss**, **profit or loss before financing and income taxes**, and **profit or loss** (IFRS 18, paras. 69–72). Labels must not imply that a subtotal excludes financing amounts when it does not (IFRS 18, para. 74). Saher's "Operating profit" will change meaning because it will exclude investment returns.
+Three totals and subtotals are required: **operating profit or loss**, **profit or loss before financing and income taxes**, and **profit or loss** (IFRS 18, paras. 69–72). Labels must faithfully represent what each subtotal includes (IFRS 18, para. 43). Saher's "Operating profit" will change meaning because it will exclude investment returns.
 
 ### 4.3 Management-defined performance measures
 
@@ -124,7 +124,7 @@ Items are grouped by shared characteristics, disaggregated where material and fa
 
 - **Deposits and T-bills (Rs 140m): investing.** This is income from cash and cash equivalents or from independently return-generating assets (IFRS 18, para. 53(b)–(c)); either route gives investing.
 - **Listed-share dividends (Rs 40m): investing**, as returns on assets held independently of distribution operations (IFRS 18, paras. 53(c), B46).
-- **Associate (Rs 75m): investing**, because investing in associates is not Saher's main business (IFRS 18, paras. 53(a), 55). It stays a separate line (IFRS 18, para. 75(a)(iii)). It already sat below "Operating profit", so operating profit is unaffected.
+- **Associate (Rs 75m): investing**, as income from an equity-accounted associate (IFRS 18, para. 53(a)); investing in associates is not a main business activity for Saher. It stays a separate line (IFRS 18, para. 75(a)(iii)). It already sat below "Operating profit", so operating profit is unaffected.
 - **Vehicle disposal gain (Rs 30m): operating.** Gains on disposal of property, plant and equipment are classified in operating (IFRS 18, para. B60(a)).
 - **Scrap sales (Rs 100m): operating**, as incidental proceeds of distribution, under the residual rule (IFRS 18, para. 52).
 - **WPPF and WWF (Rs 70m): operating**, the policy adopted for this paper. The IASB is exploring whether some non-income taxes may sit in the income-tax category (IASB, 2026, para. 2), so Saher should monitor it.
