@@ -1,15 +1,15 @@
 # IFRS 18 Transition Manual: Saher Distributors Limited
 
-**For:** Finance team (Financial Controller, Financial Reporting, Treasury, Tax, IT)
-**Companion to:** *IFRS 18 Transition: Impact on Saher Distributors Limited*, CFO Paper, Draft 4 (`Paper/ifrs18-transition-saher.md`)
-**Basis:** FY 2026 figures; Rs million unless stated
-**Status:** Draft 2 (after independent review)
+**For:** Saher finance team
+**Companion to:** *IFRS 18 Transition: Impact on Saher Distributors Limited*, CFO Paper, Draft 5 (`Paper/ifrs18-transition-saher.md`)
+**Basis:** FY 2026; Rs million
+**Status:** Draft 3
 
 ---
 
 ## 1. Purpose and Scope
 
-This manual turns the decisions in the CFO Paper (Draft 4) into procedures. It tells the finance team how to tag the general ledger, restate the comparative statement of profit or loss, prepare the new notes, change the statement of cash flows and adapt quarterly reports for Saher's first IFRS 18 reporting cycle.
+This manual turns the decisions in the CFO Paper (Draft 5) into procedures. It tells the finance team how to tag the general ledger, restate the comparative statement of profit or loss, prepare the new notes, change the statement of cash flows and adapt quarterly reports for Saher's first IFRS 18 reporting cycle.
 
 IFRS 18 supersedes IAS 1 [IFRS 18, para. C8]. For Saher, the restatement moves amounts between lines and categories without changing any amount, so profit before taxation (Rs 1,510m) and profit for the year (Rs 1,060m) stay the same (Section 4). What changes is where items sit, which subtotals are shown, and what the notes must say.
 
@@ -24,7 +24,7 @@ IFRS 18 supersedes IAS 1 [IFRS 18, para. C8]. For Saher, the restatement moves a
 | EBITDA | Option A: IFRS 18 operating profit plus depreciation and amortisation, Rs 1,990m; not an MPM [IFRS 18, para. 118(b)] |
 | Adjusted profit after tax | An MPM; Rs 1,031.5m [IFRS 18, para. 117] |
 
-**How to use this manual.** Sections 3 to 7 are procedures in working order; each ends with a control that a reviewer signs off. Where this manual and the Paper differ, the Paper's Draft 4 figures prevail.
+**How to use this manual.** Sections 3 to 7 are procedures in working order; each ends with a control that a reviewer signs off. Where this manual and the Paper differ, the Paper's Draft 5 figures prevail.
 
 **Important framing.** FY 2026 is used throughout as the worked example because it is the latest audited year. The statutory comparative year is **FY 2027**, the year immediately before first application [IFRS 18, para. C3]. Every step below is to be repeated on FY 2027 figures when the books close.
 
@@ -242,7 +242,7 @@ Control: if an IAS 36 impairment arises, add it back, or EBITDA stops matching p
 | Less: investing-category income (75 + 140 + 40) | (255) |
 | **Operating profit (new starting point)** | **1,690** |
 
-**Step 2: Reclassify interest and dividends.** Without a specified main business activity, interest paid is financing, and interest and dividends received are investing [IAS 7, para. 34A]. Paragraph 34B does not apply to Saher. Dividends paid remain financing [IAS 7, para. 33A]. Each item is presented separately and classified consistently from period to period [IAS 7, para. 31].
+**Step 2: Reclassify interest and dividends.** Without a specified main business activity, interest paid is financing, and interest and dividends received are investing [IAS 7, para. 34A]. Para. 34B does not apply. Dividends paid remain financing [IAS 7, para. 33A]. Saher's interest expense is wholly financing and its interest and dividend income wholly investing, so each total sits in one category [IAS 7, para. 34C]. Present each separately and classify consistently [IAS 7, para. 31].
 
 | Cash flow (Rs m) | IAS 7 before | IAS 7 amended | Operating | Investing | Financing |
 |---|---|---|---:|---:|---:|
@@ -252,7 +252,7 @@ Control: if an IAS 36 impairment arises, add it back, or EBITDA stops matching p
 | Dividends paid (300) | Financing | Financing | — | — | — |
 | **Net effect** | | | **+220** | **+175** | **(395)** |
 
-Check: +220 + 175 − 395 = 0. 
+Check: +220 + 175 − 395 = 0.
 
 **Step 3: Supplier payable on extended credit (best-estimate judgement).** The paragraphs reviewed for this manual do not say how cash payments on an extended-credit supplier payable are classified. Pending technical confirmation, the manual adopts the following treatment, approved by the CFO as a best estimate:
 
@@ -366,7 +366,7 @@ Each item needs a preparer and a reviewer sign-off before the auditors receive t
 - The Institute of Chartered Accountants of Pakistan (2025) *Annual Report 2025: Reports of the Boards*, Report of the Accounting Standards Board, pp. 162–163. https://icap.org.pk/view/?add=per/icap/annualreports/&file=Reports-of-the-Boards-2025.pdf
 - Securities and Exchange Commission of Pakistan (2025a) "SRO 2444 of 2025 – Adoption of IFRS 18 and IFRS 19", document record, created 18 December 2025. https://www.secp.gov.pk/document/sro-2444-of-2025-adoption-of-ifrs-18-and-ifrs-19/
 - Securities and Exchange Commission of Pakistan (2025b) *S.R.O. 2444(I)/2025*, Statutory Notification, Islamabad, 12 December 2025; single unpaginated notification, downloaded from the document record above.
-- Saher Distributors Limited (2026) *IFRS 18 Transition: Impact on Saher Distributors Limited*, CFO Paper, Draft 4. Internal; `Paper/ifrs18-transition-saher.md`.
+- Saher Distributors Limited (2026) *IFRS 18 Transition: Impact on Saher Distributors Limited*, CFO Paper, Draft 5. Internal; `Paper/ifrs18-transition-saher.md`.
 
 ---
 

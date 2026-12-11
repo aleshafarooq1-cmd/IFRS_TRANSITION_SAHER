@@ -3,7 +3,7 @@
 **To:** Chief Financial Officer, Saher Distributors Limited
 **Subject:** Replacement of IAS 1 by IFRS 18 *Presentation and Disclosure in Financial Statements*, with the related IAS 7 amendments
 **Basis:** FY 2026 (year ended 30 June 2026) statement of profit or loss, used as the restatement baseline; Rs million unless stated
-**Status:** Draft 4: Draft 3 with three citation and wording corrections from the independent review of the Transition Manual
+**Status:** Draft 5, aligned with the Transition Manual after its independent review
 
 ---
 
@@ -49,7 +49,7 @@ S.R.O. 2444(I)/2025, dated 12 December 2025, was issued under section 510 read w
 
 **Retrospective application.** IFRS 18 is applied retrospectively under IAS 8, without the quantitative information in IAS 8 para. 28(f) (IFRS 18, para. C2). For FY 2027, Saher must reconcile each restated profit or loss line item to the amounts previously presented under IAS 1 (IFRS 18, para. C3). The FY 2027 ledger must support both presentations, and the original IAS 1 reports must be retained.
 
-**IAS 34 interims.** In the first IFRS 18 year, condensed interim statements use the headings and subtotals Saher expects to use annually, despite IAS 34 para. 10 (IFRS 18, para. C4), and include comparative-period reconciliations (IFRS 18, para. C5). MPM disclosures also enter interim reports (IAS 34, para. 16A(m)), so quarterly investor messaging falls under the MPM rules from Q1 FY 2028.
+**IAS 34 interims.** In the first IFRS 18 year, condensed interim statements use the headings and subtotals Saher expects to use annually, despite IAS 34 para. 10 (IFRS 18, para. C4), and include reconciliations for the comparative periods (IFRS 18, para. C5); current-period reconciliations are optional (IFRS 18, para. C6; IAS 34, para. 61). MPM disclosures also enter interim reports (IAS 34, para. 16A(m)), so quarterly investor messaging falls under the MPM rules from Q1 FY 2028.
 
 **Early adoption.** The IASB permits it (IFRS 18, para. C1), but the S.R.O. is silent (SECP, 2025b). It is not recommended.
 
@@ -77,13 +77,13 @@ An MPM is a subtotal of income and expenses that is used in public communication
 - a statement that they give management's view and may not be comparable with similarly labelled measures of other entities (IFRS 18, para. 122);
 - a description, the reason it is useful, and how it is calculated;
 - a reconciliation to the most directly comparable IFRS subtotal (IFRS 18, para. 123(c));
-- the income-tax effect of each reconciling item and how it was determined (IFRS 18, para. 123(d)–(e)).
+- the income-tax effect and the effect on non-controlling interests of each reconciling item, and how the tax effect was determined applying para. B141 (IFRS 18, paras. 123(d)–(e), B141).
 
 Changes to an MPM must be explained (IFRS 18, para. 124). Gross profit and "operating profit or loss before depreciation, amortisation and impairments within the scope of IAS 36" are **not** MPMs (IFRS 18, para. 118(a)–(b)).
 
 ### 4.4 Aggregation, disaggregation and nature-of-expense disclosure
 
-Items are grouped by shared characteristics, disaggregated where material and faithfully labelled (IFRS 18, paras. 41–43); vague "other" labels are discouraged (IFRS 18, paras. B24–B26). Because Saher presents expenses by function, it must describe the nature of expenses in each functional line (IFRS 18, para. 82). It must also disclose in one note the totals of **depreciation, amortisation, employee benefits, impairment losses and inventory write-downs**, with the amount in each operating line item (IFRS 18, para. 83(a)(i)–(v)).
+Items are grouped by shared characteristics, disaggregated where material and faithfully labelled (IFRS 18, paras. 41–43); vague "other" labels are discouraged (IFRS 18, paras. B24–B26). Because Saher presents expenses by function, it must describe the nature of expenses in each functional line (IFRS 18, para. 82). It must also disclose in one note the totals of **depreciation, amortisation, employee benefits, impairment losses and reversals, and inventory write-downs and reversals**, with the amount in each operating line item (IFRS 18, para. 83(a)(i)–(v)).
 
 ### 4.5 Amended IAS 7
 
@@ -128,7 +128,7 @@ Items are grouped by shared characteristics, disaggregated where material and fa
 - **Vehicle disposal gain (Rs 30m): operating.** Gains on disposal of property, plant and equipment are classified in operating (IFRS 18, para. B60(a)).
 - **Scrap sales (Rs 100m): operating**, as incidental proceeds of distribution, under the residual rule (IFRS 18, para. 52).
 - **WPPF and WWF (Rs 70m): operating**, the policy adopted for this paper. The IASB is exploring whether some non-income taxes may sit in the income-tax category (IASB, 2026, para. 2), so Saher should monitor it.
-- **Supplier-payable FX loss (Rs 25m): financing**, the policy adopted for this paper. The payable is treated as extended foreign-currency credit, so judgement under para. B67 attributes the whole difference to the financing element, without allocation between categories (IFRS 18, paras. B65, B67). On ordinary trade terms it would be operating, because purchases of goods are operating (IFRS 18, paras. B55, B65). The credit terms supporting this judgement should be documented.
+- **Supplier-payable FX loss (Rs 25m): financing**, the policy adopted for this paper. The payable is treated as extended foreign-currency credit, so judgement under para. B67 attributes the whole difference to the financing element, without allocation between categories (IFRS 18, paras. B65, B67). On ordinary trade terms it would be operating, because purchases of goods are operating (IFRS 18, paras. B55, B65). Interest on such payables, where IFRS 9 identifies it, is financing (IFRS 18, paras. 61, B54(a)); if none is identified, the B67 basis should be revisited.
 - **Finance costs (Rs 410m): financing.** Borrowings only raise finance (IFRS 18, paras. 59(a), 60), and lease interest is financing (IFRS 18, para. B54(c)). They are shown separately where material (IFRS 18, para. 42).
 - **"Other income" is relabelled** to describe its contents faithfully (IFRS 18, paras. 43, B24–B26).
 
@@ -140,7 +140,7 @@ Items are grouped by shared characteristics, disaggregated where material and fa
 | Amortisation | 20 | Administrative expenses (software) |
 | Employee benefits | 1,150 | Split across functions not supplied |
 | Inventory write-downs | 45 | Cost of sales |
-| Impairment losses | Not supplied | Confirm; not assumed nil |
+| Impairment losses and reversals; reversals of write-downs | Not supplied | Confirm; not assumed nil |
 
 No split has been estimated; the FY 2027 ledger must capture it.
 
@@ -164,7 +164,7 @@ On the IFRS 18 basis EBITDA can fall about 17.6% before a breach (23.5% today), 
 - **Option A, IFRS 18 basis (Rs 1,990m):** IFRS 18 operating profit before depreciation and amortisation matches para. 118(b), so it is **not an MPM**. Any future IAS 36 impairment must also be added back to keep this status.
 - **Option B, legacy basis (Rs 2,145m):** this differs by Rs 155m (it adds Rs 180m of investing income and deducts the Rs 25m FX loss now in financing), so it is an MPM requiring paras. 121–123 disclosures, including the tax effect of those adjustments.
 
-Option A is preferred. It keeps the investor metric aligned with a reported IFRS subtotal, removes a quarterly reconciliation and tax-effect disclosure, and simplifies the lender conversation because both parties start from the same reported figure. Option B preserves continuity with past briefings but carries the full MPM disclosure burden every quarter.
+Option A is preferred: it aligns the investor metric with a reported IFRS subtotal, avoids a quarterly MPM reconciliation, and gives Saher and its lender the same starting figure. Option B preserves continuity but carries the full MPM disclosure burden every quarter.
 
 ### 5.5 Adjusted profit after tax
 
@@ -175,19 +175,20 @@ Adjusted PAT is publicised and adjusts an IFRS total, so it is an MPM (IFRS 18, 
 | Profit for the year | 1,060 |
 | Less: gain on disposal of delivery vehicles | (30) |
 | Add: tax on the gain at 5% (30 × 5%) | 1.5 |
+| Non-controlling interests | Nil (none in Saher's data; confirm) |
 | **Adjusted PAT** | **1,031.5** |
 
-The net adjustment is Rs 28.5m. The 5% rate is an assumption specified by the CFO for this paper, not a figure derived from the Rs 450m tax charge. The MPM note must state the tax effect and how it was determined (IFRS 18, para. 123(d)–(e)), so the rate should be confirmed against the FY 2026 tax computation before publication.
+The net adjustment is Rs 28.5m. The 5% rate is an assumption specified by the CFO for this paper, not a figure derived from the Rs 450m tax charge. The MPM note must state the tax effect and how it was determined (IFRS 18, para. 123(d)–(e)), and which para. B141 method applies (statutory rate, pro rata allocation or another method), so the rate should be confirmed against the FY 2026 tax computation before publication.
 
 ### 5.6 Cash flow classification
 
-Moving interest paid (Rs 395m) to financing, and interest (Rs 135m) and dividends (Rs 40m) received to investing, raises net operating cash flow by **Rs 220m** (395 − 135 − 40), with total cash flow unchanged (IAS 7, para. 34A). Total operating cash flow cannot be restated because working-capital data were not supplied. Lenders and analysts who track cash conversion should be told before the first IFRS 18 quarter, because the improvement is presentational, not economic.
+Moving interest paid (Rs 395m) to financing, and interest (Rs 135m) and dividends (Rs 40m) received to investing, raises net operating cash flow by **Rs 220m** (395 − 135 − 40), with total cash flow unchanged (IAS 7, para. 34A). Supplier payments stay operating; the Rs 25m FX loss, excluded from the new operating-profit starting point, becomes a separate reconciling item (IAS 7, paras. 18(b), 20). Total operating cash flow cannot be restated because working-capital data were not supplied. Lenders and analysts who track cash conversion should be told before the first IFRS 18 quarter, because the improvement is presentational, not economic.
 
 ---
 
 ## 6. Strategic and Operational Recommendations
 
-The actions are ordered by consequence. A covenant misunderstanding is the only item that could lead to a default notice. Systems work has the longest lead time, because FY 2027 data are already accumulating. The remaining items protect credibility with investors and the regulator.
+Actions are ordered by consequence: only a covenant misunderstanding could trigger a default notice, and systems work has the longest lead time because FY 2027 data are already accumulating.
 
 | Priority | Action | Owner | Timing |
 |---|---|---|---|
@@ -220,4 +221,5 @@ The actions are ordered by consequence. A covenant misunderstanding is the only 
 4. **IASB non-income tax project after June 2026.** Later decisions affecting WWF were not checked.
 5. **Company data not supplied, and deliberately not estimated:** the functional split of depreciation and employee benefits; impairment losses; borrowing terms; the executed facility agreement and covenant-test dates; working-capital data; and FY 2027 figures.
 6. **CFO-specified assumptions.** The 5% tax rate on the vehicle gain, and the financing classification of the Rs 25m FX loss (treating the payable as extended credit under para. B67), were specified by the CFO. Neither the rate nor the credit terms are evidenced in the data supplied.
-7. **Covenant denominator.** Whether the facility's "finance costs" includes the FX loss could not be checked without the facility agreement.
+7. **NCI and the payable's interest component.** NCI is shown as nil because none appears in Saher's data; whether IFRS 9 identifies interest on the supplier payable is unknown.
+8. **Covenant denominator.** Whether the facility's "finance costs" includes the FX loss could not be checked without the facility agreement.
