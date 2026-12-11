@@ -3,7 +3,7 @@
 **To:** Chief Financial Officer, Saher Distributors Limited
 **Subject:** Replacement of IAS 1 by IFRS 18 *Presentation and Disclosure in Financial Statements*, with the related IAS 7 amendments
 **Basis:** FY 2026 (year ended 30 June 2026) statement of profit or loss, used as the restatement baseline; Rs million unless stated
-**Status:** Draft 5, aligned with the Transition Manual after its independent review
+**Status:** Draft 6, sources aligned with the Transition Manual (Draft 4)
 
 ---
 
@@ -203,7 +203,10 @@ Actions are ordered by consequence: only a covenant misunderstanding could trigg
 
 ## 7. Reference List
 
-- European Commission / Council of the European Union (2025) *Annex to Commission Regulation amending Regulation (EU) 2023/1803 as regards International Financial Reporting Standard 18* (Council document ST 14098/25 ADD 1, D110230/01), 16 October 2025. Reproduces IFRS 18 as issued by the IASB (April 2024), including Appendices B and C and consequential amendments to IAS 7, IAS 33 and IAS 34. https://data.consilium.europa.eu/doc/document/ST-14098-2025-ADD-1/en/pdf (cited as "IFRS 18", "IAS 7" and "IAS 34").
+- IFRS Foundation (2026) *IFRS 18 Presentation and Disclosure in Financial Statements* (issued April 2024), issued-standards edition. https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ifrs18.html (cited as "IFRS 18"; primary source).
+- IFRS Foundation (2026) *IAS 7 Statement of Cash Flows*, as amended by IFRS 18, issued-standards edition. https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias7.html (cited as "IAS 7").
+- IFRS Foundation (2026) *IAS 34 Interim Financial Reporting*, as amended by IFRS 18, issued-standards edition. https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias34.html (cited as "IAS 34").
+- European Commission / Council of the European Union (2025) *Annex to Commission Regulation amending Regulation (EU) 2023/1803 as regards International Financial Reporting Standard 18* (Council document ST 14098/25 ADD 1, D110230/01), 16 October 2025. Reproduces the IASB text; used as a cross-check, including for the wording of IFRS 18 para. B141. https://data.consilium.europa.eu/doc/document/ST-14098-2025-ADD-1/en/pdf
 - IFRS Foundation (2024) *IFRS 18 Presentation and Disclosure in Financial Statements*, standard page. https://www.ifrs.org/issued-standards/list-of-standards/ifrs-18-presentation-and-disclosure-in-financial-statements/
 - International Accounting Standards Board (2026) *Presentation of Taxes or Other Charges that Are Not Tax Expense or Tax Income Applying IAS 12 (IFRS 18): Background, effects analysis and questions for the IASB*, Agenda Paper 12, June 2026. https://www.ifrs.org/content/dam/ifrs/meetings/2026/june/iasb/ap12-background-effects-analysis-questions-for-iasb.pdf
 - The Institute of Chartered Accountants of Pakistan (2025) *Annual Report 2025: Reports of the Boards*, Report of the Accounting Standards Board, pp. 162–163. https://icap.org.pk/view/?add=per/icap/annualreports/&file=Reports-of-the-Boards-2025.pdf
@@ -216,7 +219,7 @@ Actions are ordered by consequence: only a covenant misunderstanding could trigg
 ## 8. Appendix: Items Claude Could Not Verify
 
 1. **S.R.O. pagination and Gazette details.** The S.R.O. text was opened through a text-extraction tool. It is unpaginated, so it is cited without a page number, and no Gazette issue or page appears in it. The extracted text was not compared with a scanned image of the signed notification.
-2. **IASB-registered text of IFRS 18.** Paragraph numbers were verified against the EU Council reproduction of the IASB text, through a text-extraction tool, not against the IASB's registration-only copy.
+2. **Verification method.** Every cited IFRS 18, IAS 7 and IAS 34 paragraph was checked against the IFRS Foundation's 2026 issued-standards texts and cross-checked against the EU Council reproduction, through a text-extraction tool that returns summaries and short quotes, not a full verbatim reading. The sub-item wording of para. B141 was confirmed from the EU reproduction only.
 3. **IFRS 18 issue date.** "April 2024" is cited from ICAP (2025, p. 162). The exact day was not confirmed from a primary source.
 4. **IASB non-income tax project after June 2026.** Later decisions affecting WWF were not checked.
 5. **Company data not supplied, and deliberately not estimated:** the functional split of depreciation and employee benefits; impairment losses; borrowing terms; the executed facility agreement and covenant-test dates; working-capital data; and FY 2027 figures.
