@@ -1,15 +1,16 @@
-# Audit Committee Deck: Checks and Grades (Draft 2)
+# Audit Committee Deck: Checks and Grades (Draft 3)
 
-**File:** `Deck/ifrs-transition-saher-deck.pptx` (Draft 2: 17 slides, 16:9, with speaker notes). Draft 1 is kept as `ifrs-transition-saher-deck-draft1.pptx`, with its checks in `deck-checks-and-grades-draft1.md`.
-
-## Changes from Draft 1
-
-- **Agenda slide added (slide 2):** five sections with slide ranges and minutes that add up to 20 (5.5 + 5.5 + 4 + 3.5 + 1.5 for questions).
-- **Timing fixed:** the speaker notes in Draft 1 added up to about 24 minutes. They now add up to 18.5 minutes of presentation, matching the agenda.
-- **Restated P&L (slide 7)** now splits finance costs into the interest on running finance and the term loan (350) and lease interest (60), shown as "(410) combined" under IAS 1, exactly as in Paper §5.1. A commentary point on the associate was added.
-- **Risk register (slide 13)** cells were shortened to one idea each and the font raised to 14 pt. Owners use the Paper's full titles.
-**Baseline:** CFO Paper Draft 6 and Transition Manual Draft 4. The brief named Paper Draft 5 and Manual Draft 3; you approved the later versions, which have identical figures. Both named files were read in full before the deck was built.
+**File:** `Deck/ifrs-transition-saher-deck.pptx` (Draft 3: 17 slides, 16:9, with speaker notes). Earlier drafts are kept as `ifrs-transition-saher-deck-draft1.pptx` and `-draft2.pptx`, with their checks in `deck-checks-and-grades-draft1.md` and `-draft2.md`.
+**Baseline:** CFO Paper Draft 6 and Transition Manual Draft 4 (approved by you; figures identical to the Paper Draft 5 and Manual Draft 3 named in the brief, both read in full).
 **Date:** 11 December 2026. Grades are Claude's own and have not been independently reviewed.
+
+## Changes from Draft 2 (found by re-inspecting every slide at higher resolution)
+
+- **Slide 7 (restated P&L):** every IFRS 18 amount that differs from IAS 1 (130, (70), 1,690, 140, 40, 1,945, (350), (60), (25)) is now green bold, with a key, so the reader sees what moved without comparing columns.
+- **Text sizes:** body text raised to at least 14 pt where it had fallen below: roadmap phase descriptions (12 to 14 pt), decision cards (14 to 15 pt), Appendix B (13 to 14 pt), executive summary panel (15 to 16 pt).
+- **Title slide:** the title is now left-aligned with the subtitle and date line (it was centred while they were left-aligned).
+- **Layout:** the half-empty roadmap cards and summary panel were tightened.
+- **Wording:** the roadmap's "op. profit" / "op. cash" abbreviations are now spelled out.
 
 ## Slide plan (20 minutes, with the appendix not presented)
 
@@ -33,23 +34,23 @@
 | 16 | Appendix A: sources | Appendix |
 | 17 | Appendix B: items not verified or still to be confirmed | Unverified items (final slide) |
 
-## Pass/fail checks (re-run on Draft 2)
+## Pass/fail checks (re-run on Draft 3)
 
 | # | Check | Result | Evidence |
 |---|---|---|---|
 | 1 | 12–18 slides | **Pass** | 17 slides |
-| 2 | Figures match the Paper and Manual | **Pass** | An automated scan of all slide text and notes found every number verbatim in Paper Draft 6 or Manual Draft 4 (no exceptions). Key figures: revenue 18,000; GP 3,600; operating profit 1,845 to 1,690 (−155); PBFIT 1,945; interest 350 + leases 60 = 410; FX loss 25; PBT 1,510; profit 1,060; EBITDA 2,145 to 1,990; cover 5.23x / 4.85x / 4.57x; headroom 505 / 350 / 250; Adjusted PAT 1,031.5; cash flow 395 / 135 / 40 / 300 and +220 / +175 / −395 |
-| 3 | Source line on every factual slide | **Pass** | Slides 3–15 each carry a pinpoint source line, with 31 distinct paragraph references; the S.R.O. is marked unpaginated. Slides 1–2 (title, agenda), 16 (source list) and 17 (unverified items) state no standards facts |
-| 4 | No invented citations or figures | **Pass** | Every paragraph cited was checked against the IFRS Foundation texts this session. No figures beyond the Paper and Manual. Risk ratings are labelled as management's proposal |
-| 5 | All five agenda topics covered | **Pass** | See the slide plan; the agenda slide maps each topic to slides |
+| 2 | Figures match the Paper and Manual | **Pass** | An automated scan of all slide text and notes found every number verbatim in Paper Draft 6 or Manual Draft 4, with no exceptions |
+| 3 | Source line on every factual slide | **Pass** | Slides 3–15 each carry a pinpoint source line. Slides 1–2 (title, agenda) and 16 (source list) state no standards facts, and slide 17 lists the unverified items |
+| 4 | No invented citations or figures | **Pass** | Every paragraph cited was checked against the IFRS Foundation texts this session. Risk ratings are labelled as management's proposal |
+| 5 | All five agenda topics covered | **Pass** | Agenda slide maps each topic to its slides |
 | 6 | Final slide lists unverified items | **Pass** | Slide 17 |
-| — | File validity and visual QA | **Pass** | `validate.py`: all validations passed; changed slides re-rendered and checked |
+| — | File validity, timing and visual QA | **Pass** | `validate.py`: all validations passed. Speaker-note timings total 18.5 minutes plus 1.5 for questions, matching the agenda. All 17 slides were inspected |
 
 ## Grades
 
-| Graded area | Draft 1 | Draft 2 | Evidence |
-|---|---:|---:|---|
-| Cross-document consistency | 9.5 | **10** | The P&L now mirrors Paper §5.1 line for line, including the 350 / 60 finance-cost split. Every figure is verbatim from the Paper or Manual (automated scan, no exceptions). Terms match: operating profit; profit before financing and income taxes; Option A / Option B; MPM; provisional tax and NCI. So do the dates (FY 2027 comparative, Q1 FY 2028, FY 2028) and conclusions (Option A preferred, no early adoption, lender agreement first, best-estimate cash treatment). Owner titles follow the Paper |
-| Citation rigour | 9.5 | **9.5** | Pinpoint source lines on all 13 factual slides (31 distinct paragraph references, plus ICAP pp. 162–163 and the S.R.O.). *Why not 10:* paragraph checks were made through a text-extraction tool, as disclosed on slide 17 |
-| Executive clarity and completeness | 9.5 | **9.5** | The agenda maps the 20 minutes and highlights the decision section; the notes now time to 18.5 minutes; the risk register reads at a glance; every brief topic has its own slides. *Why not 10:* the restated P&L (slide 7) is still a 17-row table. It is kept in full because the brief requires revenue and the restated subtotals, and the commentary panel and notes summarise it |
-| Fictional data integrity | 10 | **10** | Only brief, Paper and Manual figures; assumptions (5% rate, NCI nil, FX basis) are labelled provisional or as CFO judgements; the one non-source number in Draft 1 (an axis label) had already been removed |
+| Graded area | Draft 1 | Draft 2 | Draft 3 | Evidence |
+|---|---:|---:|---:|---|
+| Cross-document consistency | 9.5 | 10 | **10** | Every figure is verbatim from the Paper or Manual (automated scan, no exceptions). The P&L mirrors Paper §5.1 line for line, including the 350 / 60 split. Terms, owner titles, dates and conclusions match the Paper and Manual |
+| Citation rigour | 9.5 | 9.5 | **9.5** | Pinpoint source lines on all 13 factual slides (IFRS 18, IAS 7 and IAS 34 paragraphs; ICAP pp. 162–163; the S.R.O. marked unpaginated); no fabricated references. *Why not 10:* the paragraphs were checked through a text-extraction tool rather than a full verbatim reading, as slide 17 discloses. Another redraft cannot fix this; it would need a verbatim reading of the standards |
+| Executive clarity and completeness | 9.5 | 9.5 | **9.5** | Agenda and timings fit 20 minutes; one message per slide title; changes highlighted on the P&L; body text at 14 pt or above on content slides; four explicit decisions; risks with owners; roadmap and next steps. *Why not 10:* the restated P&L remains a 17-row table, kept in full because the brief requires revenue and all restated subtotals; it is now highlighted, explained in the commentary panel and summarised in the notes |
+| Fictional data integrity | 10 | 10 | **10** | Only figures from the brief, Paper and Manual; assumptions (5% rate, NCI nil, FX basis) are labelled provisional or as CFO judgements |
