@@ -3,7 +3,7 @@
 **For:** Saher finance team
 **Companion to:** *IFRS 18 Transition: Impact on Saher Distributors Limited*, CFO Paper, Draft 5 (`Paper/ifrs18-transition-saher.md`)
 **Basis:** FY 2026; Rs million
-**Status:** Draft 3
+**Status:** Draft 4 (after the ChatGPT review of Draft 2)
 
 ---
 
@@ -46,31 +46,29 @@ IFRS 18 applies to annual reporting periods beginning on or after 1 January 2027
 
 **Data already at risk.** FY 2027 began on 1 July 2026. Q1 and Q2 FY 2027 postings must be re-tagged in Phase 1; Q1 FY 2027 is also the comparative for the first IFRS 18 interim.
 
-Filing deadlines for PSX quarterly and annual reports are not restated here; use Saher's existing reporting calendar.
-
 ---
 
 ## 3. Line-Item Mapping Table
 
 Classification follows the five categories (operating, investing, financing, income taxes, discontinued operations) [IFRS 18, para. 47]. Operating is the residual category [IFRS 18, para. 52].
 
-| # | IAS 1 line (FY 2026) | Sub-component | Rs m | IFRS 18 category | IFRS 18 line | Rule |
-|---|---|---|---:|---|---|---|
-| 1 | Revenue | Sales of packaged food and personal care products | 18,000 | Operating | Revenue | [IFRS 18, para. 52] |
-| 2 | Cost of sales | Purchases, freight-in, warehouse costs, inventory write-downs (45) | (14,400) | Operating | Cost of sales | [IFRS 18, paras. 52, 82(a), B55] |
-| 3 | Distribution costs | Delivery fleet, sales staff, vehicle depreciation | (1,350) | Operating | Distribution costs | [IFRS 18, para. 52] |
-| 4 | Administrative expenses | Head office staff, rent, IT, software amortisation | (620) | Operating | Administrative expenses | [IFRS 18, para. 52] |
-| 5a | Other income | Profit on bank deposits and T-bills | 140 | **Investing** | Profit on bank deposits and T-bills | [IFRS 18, para. 53(b)–(c)] |
-| 5b | Other income | Dividends from listed shares | 40 | **Investing** | Dividend income from listed shares | [IFRS 18, paras. 53(c), B46] |
-| 5c | Other income | Gain on disposal of delivery vehicles | 30 | Operating | Other operating income | [IFRS 18, para. B60(a)] |
-| 5d | Other income | Scrap sales | 100 | Operating | Other operating income | [IFRS 18, para. 52] |
-| 6a | Other expenses | WPPF and WWF | (70) | Operating | Other operating expenses | Policy; [IFRS 18, para. 52] |
-| 6b | Other expenses | Exchange loss on foreign supplier payable | (25) | **Financing** | Exchange loss on foreign supplier payable | [IFRS 18, paras. B65, B67] |
-| 7a | Finance costs | Interest on running finance and term loan | (350) | Financing | Interest on running finance and term loan | [IFRS 18, paras. 59(a), 60] |
-| 7b | Finance costs | Interest on lease liabilities | (60) | Financing | Interest on lease liabilities | [IFRS 18, paras. 61, B54(c)] |
-| 8 | Share of profit of associate | 30% equity-accounted logistics company | 75 | Investing | Share of profit of associate | [IFRS 18, paras. 53(a), 75(a)(iii)] |
-| 9 | Taxation | Income tax charge | (450) | Income taxes | Taxation | [IFRS 18, para. 47] |
-| — | None | No discontinued operations in FY 2026 data | — | Discontinued operations | Not presented | [IFRS 18, para. 47] |
+| # | IAS 1 line (FY 2026) | Sub-component | Rs m | IFRS 18 category | Rule |
+|---|---|---|---:|---|---|
+| 1 | Revenue | Sales of packaged food and personal care products | 18,000 | Operating | [IFRS 18, para. 52] |
+| 2 | Cost of sales | Purchases, freight-in, warehouse costs, inventory write-downs (45) | (14,400) | Operating | [IFRS 18, paras. 52, 82(a), B55] |
+| 3 | Distribution costs | Delivery fleet, sales staff, vehicle depreciation | (1,350) | Operating | [IFRS 18, para. 52] |
+| 4 | Administrative expenses | Head office staff, rent, IT, software amortisation | (620) | Operating | [IFRS 18, para. 52] |
+| 5a | Other income | Profit on bank deposits and T-bills | 140 | **Investing** | [IFRS 18, para. 53(b)–(c)] |
+| 5b | Other income | Dividends from listed shares | 40 | **Investing** | [IFRS 18, paras. 53(c), B46] |
+| 5c | Other income | Gain on disposal of delivery vehicles | 30 | Operating | [IFRS 18, para. B60(a)] |
+| 5d | Other income | Scrap sales | 100 | Operating | [IFRS 18, para. 52] |
+| 6a | Other expenses | WPPF and WWF | (70) | Operating | Policy; [IFRS 18, para. 52] |
+| 6b | Other expenses | Exchange loss on foreign supplier payable | (25) | **Financing** | [IFRS 18, paras. B65, B67] |
+| 7a | Finance costs | Interest on running finance and term loan | (350) | Financing | [IFRS 18, paras. 59(a), 60] |
+| 7b | Finance costs | Interest on lease liabilities | (60) | Financing | [IFRS 18, paras. 61, B54(c)] |
+| 8 | Share of profit of associate | 30% equity-accounted logistics company | 75 | Investing | [IFRS 18, paras. 53(a), 75(a)(iii)] |
+| 9 | Taxation | Income tax charge | (450) | Income taxes | [IFRS 18, para. 47] |
+| — | None | No discontinued operations in FY 2026 data | — | Discontinued operations | [IFRS 18, para. 47] |
 
 **Nature items inside function lines** stay operating and stay in their function lines; they are disclosed, not moved (Section 5A): depreciation 280, amortisation 20, employee benefits 1,150, inventory write-downs 45 [IFRS 18, para. 83].
 
@@ -79,7 +77,7 @@ Classification follows the five categories (operating, investing, financing, inc
 1. Export the FY 2027 trial balance of every income-statement account.
 2. Add two attributes to each account: **IFRS 18 category** (OPR, INV, FIN, TAX, DISC) and **nature code** (DEP, AMO, EMP, IMP, INVWD, OTHER).
 3. Split shared accounts so that each holds only one category. At minimum, "Other income" becomes four accounts (5a–5d), "Other expenses" becomes two (6a–6b), and finance costs become two (7a–7b).
-4. For any FX account, record the item that gave rise to the difference. Supplier payables treated as extended credit go to FIN; ordinary trade payables and receivables stay OPR. Never split one difference between categories [IFRS 18, para. B67]. If tracing would involve undue cost or effort, the fallback is OPR [IFRS 18, para. B68].
+4. Tag FX accounts by the item that gave rise to the difference: the extended-credit supplier payable to FIN, other trade items to OPR, never splitting one difference [IFRS 18, para. B67]; the undue-cost fallback is OPR [IFRS 18, para. B68].
 
 ---
 
@@ -157,7 +155,7 @@ Present material financing items separately [IFRS 18, para. 42].
 
 **Step 8: Apply retrospectively.** IFRS 18 is applied retrospectively under IAS 8, without the quantitative information in IAS 8 para. 28(f) [IFRS 18, para. C2].
 
-**Associate election.** On first application, an entity eligible under IAS 28 para. 18 may change its election for an associate from the equity method to fair value through profit or loss [IFRS 18, para. C7]. The Paper retains equity accounting; no change is planned.
+**Associate election.** An eligible entity may switch an associate from equity accounting to fair value through profit or loss on first application [IFRS 18, para. C7]; the Paper retains equity accounting.
 
 ---
 
@@ -179,23 +177,24 @@ Because Saher presents operating expenses by function, it must (a) present cost 
 
 | Nature | Total | Cost of sales | Distribution costs | Administrative expenses | Non-operating lines |
 |---|---:|---:|---:|---:|---|
-| Depreciation | 280 | To be captured from ledger | To be captured (includes vehicles) | To be captured from ledger | None identified; confirm |
-| Amortisation | 20 | — | — | 20 (software) | None identified; confirm |
-| Employee benefits | 1,150 | To be captured from ledger | To be captured from ledger | To be captured from ledger | None identified; confirm |
-| Inventory write-downs | 45 | 45 | — | — | None |
+| Depreciation | 280 | To be captured from ledger | To be captured (includes vehicles) | To be captured from ledger | To be investigated |
+| Amortisation | 20 | — | — | 20 (software) | To be investigated |
+| Employee benefits | 1,150 | To be captured from ledger | To be captured from ledger | To be captured from ledger | To be investigated |
+| Inventory write-downs | 45 | 45 | — | — | To be investigated |
 | Reversals of inventory write-downs | Not supplied | Confirm; not assumed nil | | | |
 | Impairment losses and reversals (IAS 36) | Not supplied | Confirm; not assumed nil | | | |
 
 **Step 3: Capture procedure.**
 1. Use the nature code from Section 3 to extract each total by cost centre.
 2. Map cost centres to function lines (warehouse to cost of sales, fleet and sales to distribution, head office to administration).
-3. Check that each row cross-casts to its total (for example, depreciation across the three functions must equal 280), and that the depreciation and amortisation totals agree with the fixed asset and intangible registers.
+3. Check each row cross-casts to its total (depreciation across functions = 280) and agrees with the asset registers.
 4. Confirm with the asset register whether any IAS 36 impairment arose; record "nil" only on evidence.
-5. Reviewer control: explain any function split that moves materially from the prior quarter.
+5. For each of the five totals, search the investing and financing lines for included amounts (for example, depreciation charged to a financing or investing item) and list any found; enter "None" only when the search is documented [IFRS 18, para. 83(b)(ii)]. Evidence: nature-code extraction report.
+6. Reviewer control: explain any function split that moves materially from the prior quarter. Evidence: register reconciliations signed by the reviewer.
 
 ### 5B. Management-defined performance measures
 
-An MPM is a subtotal of income and expenses used in public communications outside the financial statements, used to communicate management's view of an aspect of overall financial performance, and not listed in para. 118 or otherwise required [IFRS 18, para. 117]. All MPMs go in a single note stating that they show management's view and may not be comparable with similarly labelled measures of other entities [IFRS 18, para. 122]. For each MPM, Saher must give a description and why it is useful; how it is calculated; a reconciliation to the most directly comparable para. 118 subtotal or required total; the income tax effect and the effect on non-controlling interests (NCI) of each reconciling item; and how the tax effect was determined [IFRS 18, para. 123(a)–(e)]. Changes to an MPM must be explained [IFRS 18, para. 124].
+An MPM is a publicised subtotal of income and expenses that communicates management's view of performance and is not a para. 118 or other required subtotal [IFRS 18, para. 117]. All MPMs go in one note with the para. 122 statement [IFRS 18, para. 122]; for each, give its description and usefulness, calculation, reconciliation, tax and NCI effects of each reconciling item, and the tax method [IFRS 18, para. 123(a)–(e)]. Changes must be explained [IFRS 18, para. 124].
 
 **Step 1: Classify each public measure.**
 
@@ -214,18 +213,27 @@ An MPM is a subtotal of income and expenses used in public communications outsid
 | Add: IAS 36 impairments | None supplied |
 | **EBITDA** | **1,990** |
 
+**Covenant proxy control (Treasury).** Record the Paper's simplified proxy quarterly; the facility agreement governs.
+
+| Rs million | Base | If lender counts the FX loss |
+|---|---:|---:|
+| EBITDA (Option A) | 1,990 | 1,990 |
+| Finance costs | 410 | 435 |
+| Cover (minimum 4.0x) | 4.85x | 4.57x |
+| Headroom above 4.0x | 350 | 250 |
+
 Control: if an IAS 36 impairment arises, add it back, or EBITDA stops matching para. 118(b) and becomes an MPM. The legacy basis (Rs 2,145m: Rs 1,990m + 180 investing income − 25 FX loss) would be an MPM needing the full note.
 
-**Step 3: Adjusted PAT reconciliation (MPM note).** Reconcile to profit for the year, a required total [IFRS 18, paras. 69(c), 123(c)].
+**Step 3: Adjusted PAT reconciliation (MPM note), provisional until Tax signs off the rate and method.** Reconcile to profit for the year, a required total [IFRS 18, paras. 69(c), 123(c)].
 
 | Rs million | Gross | Income tax effect | NCI effect | Net |
 |---|---:|---:|---:|---:|
 | Profit for the year | | | | 1,060 |
-| Exclude: gain on disposal of delivery vehicles | (30) | 1.5 | Nil | (28.5) |
+| Exclude: gain on disposal of delivery vehicles | (30) | 1.5 (provisional) | Nil (provisional) | (28.5) |
 | **Adjusted profit after tax** | | | | **1,031.5** |
 
-- **Tax effect method (para. 123(e)):** the note must say how the tax effect was determined applying para. B141, which allows (a) the statutory rate applicable to the transaction, (b) a reasonable pro rata allocation of current and deferred tax, or (c) another method that achieves a more appropriate allocation [IFRS 18, paras. 123(e), B141]. The 5% rate was specified by the CFO, applied to the gain (30 × 5% = 1.5). Describe it as method (a) only if Tax confirms it is the statutory rate on vehicle disposals; otherwise describe it as method (c). Confirm the rate against the FY 2026 tax computation for this worked example, and the FY 2027 computation for the comparative.
-- **NCI effect:** nil, because no non-controlling interests appear in Saher's data. This is flagged for confirmation.
+- **Tax effect method (para. 123(e)):** the note must say how the tax effect was determined applying para. B141, which allows (a) the statutory rate applicable to the transaction, (b) a reasonable pro rata allocation of current and deferred tax, or (c) another method that achieves a more appropriate allocation [IFRS 18, paras. 123(e), B141]. Tax must select the method on evidence: (a) if 5% is the statutory rate applicable to vehicle disposals; (b) if a pro rata allocation is used; (c) only where Tax can show it gives a more appropriate allocation. The CFO's 5% rate (30 × 5% = 1.5) is an assumption, not a method, so the tax effect stays provisional until Tax signs off. Confirm the rate against the FY 2026 tax computation for this worked example, and the FY 2027 computation for the comparative.
+- **NCI effect:** nil (provisional), because no non-controlling interests appear in Saher's data; confirm from the consolidation records before publication. Evidence: tax computation and consolidation schedule.
 
 **Step 4: Draft the note text.** (1) The para. 122 statement. (2) Description and usefulness: "Adjusted profit after tax is profit for the year excluding gains on disposal of delivery vehicles, net of tax. Management uses it to show profit from Saher's distribution business without the effect of fleet-replacement timing, which varies from year to year." (3) Calculation and reconciliation table above. (4) Tax and NCI method. Investor Relations and the Audit Committee approve the wording; the same definition must be used in investor presentations and PSX announcements.
 
@@ -242,28 +250,35 @@ Control: if an IAS 36 impairment arises, add it back, or EBITDA stops matching p
 | Less: investing-category income (75 + 140 + 40) | (255) |
 | **Operating profit (new starting point)** | **1,690** |
 
-**Step 2: Reclassify interest and dividends.** Without a specified main business activity, interest paid is financing, and interest and dividends received are investing [IAS 7, para. 34A]. Para. 34B does not apply. Dividends paid remain financing [IAS 7, para. 33A]. Saher's interest expense is wholly financing and its interest and dividend income wholly investing, so each total sits in one category [IAS 7, para. 34C]. Present each separately and classify consistently [IAS 7, para. 31].
+**Step 2: Reclassify interest and dividends.** Without a specified main business activity, interest paid is financing, and interest and dividends received are investing [IAS 7, para. 34A]. Para. 34B does not apply. Dividends paid remain financing [IAS 7, para. 33A]. Present each separately and classify consistently [IAS 7, para. 31].
 
-| Cash flow (Rs m) | IAS 7 before | IAS 7 amended | Operating | Investing | Financing |
+| Cash flow (Rs m) | IAS 7 before | IAS 7 amended | Change: operating | Change: investing | Change: financing |
 |---|---|---|---:|---:|---:|
 | Interest paid (395) | Operating | Financing | +395 | — | (395) |
 | Interest received 135 | Operating | Investing | (135) | +135 | — |
 | Dividends received 40 | Operating | Investing | (40) | +40 | — |
-| Dividends paid (300) | Financing | Financing | — | — | — |
+| Dividends paid (300) | Financing | Financing | No change | No change | No change (300 stays financing) |
 | **Net effect** | | | **+220** | **+175** | **(395)** |
 
 Check: +220 + 175 − 395 = 0.
 
-**Step 3: Supplier payable on extended credit (best-estimate judgement).** The paragraphs reviewed for this manual do not say how cash payments on an extended-credit supplier payable are classified. Pending technical confirmation, the manual adopts the following treatment, approved by the CFO as a best estimate:
+**Step 3: Supplier payable on extended credit (best-estimate judgement).** No paragraph reviewed addresses settlement of an extended-credit payable directly. Pending auditor confirmation, the CFO approved this treatment:
 
 1. **Payments to the supplier stay in operating activities.** The payable arises from purchases of goods for resale, and IAS 7's reclassification of interest paid [IAS 7, para. 34A] covers interest, not settlement of the purchase price. No interest component on this payable appears in the data supplied, so no part of the payment is moved to financing.
-2. **Control: identify any interest component.** The B67 treatment assumes the payable has a financing element. Interest on payables for goods or services, identified under IFRS 9, is a financing-category expense [IFRS 18, paras. 61, B54(a)]. Treasury must document whether IFRS 9 identifies interest on this payable. If it does, present that interest in financing in profit or loss and classify the matching part of each payment as interest paid in financing [IAS 7, paras. 34A, 34C]. If it does not, there is arguably no financing element, and the Financial Controller must refer the B67 basis back to the CFO before the Q1 FY 2028 pack.
-3. **The Rs 25m exchange loss is a separate reconciling item.** Because it sits in the financing category, it is outside operating profit, the new starting point. But the payable balance used for the working-capital movement includes it. Deduct Rs 25m in the operating reconciliation, labelled "Exchange loss on foreign supplier payable included in working-capital movement". IAS 7 provides for adjusting operating profit for non-cash items and for operating cash flows whose income or expenses are not in the operating category [IAS 7, paras. 18(b)(i), 18(b)(iv), 20]. The deduction is the same whether the loss is unrealised (it removes a non-cash increase in the payable) or realised (it captures the extra cash paid to the supplier).
-4. **Effect on the Section 6 figures.** None. The Rs 25m was already deducted inside profit before taxation under the old starting point. The +220 reclassification in Step 2 is unchanged.
+2. **Control: evidence the financing element.** B67 calls for judgement on the facts; it does not make every extended-credit payable financing [IFRS 18, para. B67]. Treasury's memo must record the contractual payment terms, Saher's normal supplier credit period, the extended period granted, any price difference for the longer terms, and why the whole exchange difference is attributed to financing. Interest on payables for goods or services, identified under IFRS 9, is a financing-category expense [IFRS 18, paras. 61, B54(a)]. Treasury must document whether IFRS 9 identifies interest on this payable. If it does, present that interest in financing in profit or loss and classify the matching part of each payment as interest paid in financing [IAS 7, para. 34A]. If it does not, there is arguably no financing element, and the Financial Controller must refer the B67 basis back to the CFO before the Q1 FY 2028 pack.
+3. **The Rs 25m exchange loss is a separate reconciling item.** Because it sits in the financing category, it is outside operating profit, the new starting point. But the payable balance used for the working-capital movement includes it. Deduct Rs 25m in the operating reconciliation, labelled "Exchange loss on foreign supplier payable included in working-capital movement". IAS 7 provides for adjusting operating profit for non-cash items and for operating cash flows whose income or expenses are not in the operating category [IAS 7, paras. 18(b)(i), 18(b)(iv), 20]. The deduction is the same in both cases:
+
+| Case | Payable movement | Cash paid to supplier | Why deduct 25 |
+|---|---|---|---|
+| Unrealised at year-end | Payable rises by 25 with no cash paid | None for the 25 | Removes a non-cash increase that the working-capital add-back would otherwise count |
+| Realised on settlement | Payable derecognised at its carrying amount before the loss | Carrying amount plus 25 | Captures the extra 25 of cash, which operating profit does not include |
+
+A loss partly realised splits between the two rows, so the total deduction is still the Rs 25m recognised in the period.
+4. **Effect on Section 6 figures.** None; the +220 in Step 2 is unchanged.
 
 This judgement is logged in Section 11 and should be confirmed with the auditors before the Q1 FY 2028 pack.
 
-**Step 4: Limits.** Total restated operating cash flow cannot be computed because working-capital data were not supplied. Use the steps above on the FY 2027 statement of cash flows once working-capital movements are available, and tie the restated net change in cash to the figure previously reported.
+**Step 4: Limits.** Total restated operating cash flow needs working-capital data, which were not supplied. When applied to FY 2027, the restated net change in cash must equal the figure previously reported.
 
 The IAS 7 amendments apply when IFRS 18 is applied [IAS 7, para. 64], so they start in FY 2028, with FY 2027 restated.
 
@@ -298,38 +313,43 @@ The IAS 34 amendments apply when IFRS 18 is applied; in the first year, interim 
 
 ## 8. Finance Team Readiness Checklist
 
-Each item needs a preparer and a reviewer sign-off before the auditors receive the FY 2028 Q1 pack.
+Each item lists the evidence that proves completion. Record sign-off for each group in the table below before the auditors receive the Q1 FY 2028 pack.
+
+| Group | Preparer | Evidence reference | Date | Reviewer sign-off |
+|---|---|---|---|---|
+| A–H (one row each) | | | | |
 
 **A. Governance**
-- [ ] Main-business-activity assessment documented and approved [IFRS 18, paras. 49–51]
-- [ ] Policy papers approved for WPPF/WWF (operating) and the supplier-payable FX loss (financing, with credit terms evidenced) [IFRS 18, para. B67]
+- [ ] Main-business-activity assessment documented and approved [IFRS 18, paras. 49–51]. Evidence: signed classification policy memo
+- [ ] Policy papers approved for WPPF/WWF (operating) and the supplier-payable FX loss (financing) [IFRS 18, para. B67]. Evidence: FX classification memo agreed with the auditors
 - [ ] Decision not to early-adopt minuted
 
 **B. Ledger and mapping**
 - [ ] Every P&L account carries an IFRS 18 category and a nature code
 - [ ] "Other income", "Other expenses" and finance costs split into the sub-accounts in Section 3
-- [ ] Mapping reviewed by the Financial Controller; change log maintained
+- [ ] Mapping reviewed by the Financial Controller. Evidence: signed general ledger mapping report and change log
 
 **C. Restated comparative**
 - [ ] FY 2027 restated P&L prepared with the Section 4 steps
-- [ ] C3 reconciliation complete; reclassification column nets to zero [IFRS 18, para. C3]
+- [ ] C3 reconciliation complete; reclassification column nets to zero [IFRS 18, para. C3]. Evidence: restatement reconciliation workbook
 - [ ] Profit before taxation and profit for the year agree with FY 2027 as reported under IAS 1
 - [ ] Original IAS 1 statements archived
 
 **D. Notes**
 - [ ] Para. 82(b) descriptions drafted for each function line
-- [ ] Para. 83 schedule complete; splits cross-cast to totals and to registers
+- [ ] Para. 83 schedule complete; splits cross-cast to totals. Evidence: fixed asset and intangible register reconciliations
 - [ ] Impairment position confirmed with evidence
 
 **E. MPMs**
 - [ ] Inventory of every measure used in investor presentations, PSX announcements and the directors' report
 - [ ] EBITDA defined as Option A in writing (Rs 1,990m basis)
-- [ ] Adjusted PAT note includes the para. 122 statement, reconciliation, tax effect (5% rate confirmed) and NCI effect (nil confirmed) [IFRS 18, paras. 122–123]
+- [ ] Adjusted PAT note includes the para. 122 statement, reconciliation, tax effect and NCI effect [IFRS 18, paras. 122–123]. Evidence: Tax-approved computation and B141 method
 - [ ] Audit Committee approval of definitions
 
 **F. Cash flows**
 - [ ] Indirect method starts from operating profit [IAS 7, para. 18(b)]
 - [ ] Interest paid, interest received and dividends received reclassified [IAS 7, para. 34A]
+- [ ] Dividends paid (Rs 300m) confirmed as financing [IAS 7, para. 33A]
 - [ ] Extended-credit supplier payments kept in operating, with the Rs 25m FX loss as a separate reconciling item; treatment confirmed with the auditors
 
 **G. Interims**
@@ -338,7 +358,7 @@ Each item needs a preparer and a reviewer sign-off before the auditors receive t
 - [ ] MPM note in each interim [IAS 34, para. 16A(m)]
 
 **H. Lenders and communication**
-- [ ] Covenant definition agreed with the lender (Paper recommendation 1), including whether "finance costs" includes the Rs 25m FX loss
+- [ ] Covenant definition agreed with the lender (Paper recommendation 1), including whether "finance costs" includes the Rs 25m FX loss. Evidence: lender's written confirmation
 - [ ] Expected-impact disclosure in the FY 2027 annual report (Paper recommendation 5)
 - [ ] Analyst and lender briefing held before Q1 FY 2028
 
@@ -351,21 +371,20 @@ Each item needs a preparer and a reviewer sign-off before the auditors receive t
 - **Investing category.** Income and expenses from associates and joint ventures, cash and cash equivalents, and assets that generate a return largely independently of the entity's other resources [IFRS 18, para. 53].
 - **Financing category.** Income and expenses from liabilities that only raise finance, plus, for other liabilities, interest and interest-rate effects only where identified under other IFRS Accounting Standards [IFRS 18, paras. 59–61].
 - **Specified main business activity.** Investing in assets or financing customers as a main business activity; not applicable to Saher [IFRS 18, paras. 49–51].
-- **Operating profit.** The IFRS 18 subtotal of all operating-category items; Rs 1,690m for FY 2026 [IFRS 18, para. 69(a)].
-- **Profit before financing and income taxes.** Operating profit plus investing-category items; Rs 1,945m [IFRS 18, para. 69(b)].
 - **Management-defined performance measure (MPM).** A publicised subtotal of income and expenses expressing management's view, other than a para. 118 subtotal [IFRS 18, para. 117].
-- **Para. 118 subtotals.** Subtotals that are never MPMs, including gross profit and operating profit before depreciation, amortisation and IAS 36 impairments [IFRS 18, para. 118].
-- **C3 reconciliation.** The line-by-line bridge from IAS 1 to IFRS 18 amounts for the comparative year [IFRS 18, para. C3].
 - **Extended credit (FX).** A supplier payable with a financing element; its exchange difference is classified by judgement and not split between categories [IFRS 18, para. B67].
 
 ---
 
 ## 10. Reference List
 
-- European Commission / Council of the European Union (2025) *Annex to Commission Regulation amending Regulation (EU) 2023/1803 as regards International Financial Reporting Standard 18* (Council document ST 14098/25 ADD 1, D110230/01), 16 October 2025. Reproduces IFRS 18 as issued by the IASB (April 2024), including Appendices B and C and the consequential amendments to IAS 7 and IAS 34. https://data.consilium.europa.eu/doc/document/ST-14098-2025-ADD-1/en/pdf (cited as "IFRS 18", "IAS 7" and "IAS 34").
+- IFRS Foundation (2026) *IFRS 18 Presentation and Disclosure in Financial Statements* (issued April 2024), IFRS Accounting Standards, issued-standards edition. https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ifrs18.html (cited as "IFRS 18"; primary source).
+- IFRS Foundation (2026) *IAS 7 Statement of Cash Flows*, as amended by IFRS 18, issued-standards edition. https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias7.html (cited as "IAS 7").
+- IFRS Foundation (2026) *IAS 34 Interim Financial Reporting*, as amended by IFRS 18, issued-standards edition. https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias34.html (cited as "IAS 34").
+- European Commission / Council of the European Union (2025) *Annex to Commission Regulation amending Regulation (EU) 2023/1803 as regards International Financial Reporting Standard 18* (ST 14098/25 ADD 1), 16 October 2025. Reproduces the IASB text; used as a cross-check, including for the wording of IFRS 18 para. B141(a)–(c). https://data.consilium.europa.eu/doc/document/ST-14098-2025-ADD-1/en/pdf
 - The Institute of Chartered Accountants of Pakistan (2025) *Annual Report 2025: Reports of the Boards*, Report of the Accounting Standards Board, pp. 162–163. https://icap.org.pk/view/?add=per/icap/annualreports/&file=Reports-of-the-Boards-2025.pdf
 - Securities and Exchange Commission of Pakistan (2025a) "SRO 2444 of 2025 – Adoption of IFRS 18 and IFRS 19", document record, created 18 December 2025. https://www.secp.gov.pk/document/sro-2444-of-2025-adoption-of-ifrs-18-and-ifrs-19/
-- Securities and Exchange Commission of Pakistan (2025b) *S.R.O. 2444(I)/2025*, Statutory Notification, Islamabad, 12 December 2025; single unpaginated notification, downloaded from the document record above.
+- Securities and Exchange Commission of Pakistan (2025b) *S.R.O. 2444(I)/2025*, Statutory Notification, Islamabad, 12 December 2025; single unpaginated notification (operative text: replacement of IAS 1 by IFRS 18 for annual periods beginning on or after 1 January 2027). Downloaded from https://www.secp.gov.pk/document/sro-2444-of-2025-adoption-of-ifrs-18-and-ifrs-19/
 - Saher Distributors Limited (2026) *IFRS 18 Transition: Impact on Saher Distributors Limited*, CFO Paper, Draft 5. Internal; `Paper/ifrs18-transition-saher.md`.
 
 ---
@@ -376,8 +395,8 @@ Each item needs a preparer and a reviewer sign-off before the auditors receive t
 1. **ICAP adoption-status PDF (as at 1 January 2026) and ICAP "Navigating IFRS 18" webinar notice.** Neither could be located through search or ICAP's standards page, so neither is cited. Pakistani adoption is cited to the S.R.O. itself [SECP, 2025b], opened through the SECP document page.
 2. **Scribd S.R.O. mirror.** Not used; the SECP copy was available.
 3. **S.R.O. pagination and Gazette details.** The notification is unpaginated and shows no Gazette issue or page; it is cited without a page number.
-4. **IASB registered text.** Paragraphs were checked against the EU Council reproduction through a text-extraction tool, not the IASB's registration-only copy. Some paragraphs (including B67 and C1–C8) were reviewed from extracted summaries rather than a full verbatim reading.
-5. **Secondary sources not used.** The IFRS 18 Reference Material PDF, Supporting Materials hub, Deloitte IAS Plus and the KPMG guide were not needed to confirm paragraph numbers and are not cited.
+4. **Verification method.** Every cited IFRS 18, IAS 7 and IAS 34 paragraph was checked against the IFRS Foundation's 2026 issued-standards texts, and cross-checked against the EU Council reproduction, through a text-extraction tool that returns summaries and short quotes, not a full verbatim reading. The sub-item wording of IFRS 18 para. B141(a)–(c) was confirmed from the EU reproduction only.
+5. **Secondary sources deliberately not used.** The IFRS 18 Reference Material PDF, Supporting Materials hub, Deloitte IAS Plus and the KPMG guide were not consulted, because the primary texts were accessible; none is cited.
 6. **Not reviewed:** IAS 8 para. 28(f) (referred to in C2); IAS 28 para. 18 eligibility (relevant to C7); IFRS 18 para. 125 (within the IAS 34 para. 16A(m) cross-reference); IAS 8 paras. 6A–6N (cross-referenced by amended IAS 34 para. 10).
 
 **Company data not supplied, and not estimated**
